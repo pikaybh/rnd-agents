@@ -1,0 +1,53 @@
+sources:
+  - id: ntis_rndgate
+    name: "국가R&D 통합공고"
+    url: "https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do"
+    kind: required
+    max_items: 40
+    include_url_contains: ["view.do?roRndUid="]
+    keywords: ["국토교통", "과학기술정보통신", "산업통상", "행정안전", "다부처", "중소벤처"]
+  - id: snu_rnd
+    name: "서울대 연구처 산학협력단"
+    url: "https://snurnd.snu.ac.kr/?q=board/bd003/page/2?pmove=1"
+    kind: required
+    max_items: 30
+    include_url_contains: ["board/bd003/view"]
+  - id: iris
+    name: "범부처통합연구지원시스템"
+    url: "https://www.iris.go.kr/contents/retrieveAncmPrntcListView.do"
+    kind: required
+    max_items: 40
+    include_url_contains: ["retrieveAncmPrntcListView.do?"]
+  - id: kaia
+    name: "국토교통R&D"
+    url: "http://www.kaia.re.kr/portal/bbs/list/B0000072.do?menuNo=201228"
+    kind: required
+    max_items: 40
+    include_url_contains: ["/portal/bbs/view/B0000072/"]
+  - id: nrf
+    name: "NRF 한국연구재단"
+    url: "https://www.nrf.re.kr/biz/notice/list?menu_no=362"
+    kind: required
+    max_items: 40
+    include_url_contains: ["/biz/notice/view"]
+  - id: msit
+    name: "과기부 R&D"
+    url: "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311"
+    kind: required
+    max_items: 40
+    exclude_title_contains: ["정상화 과제 제안", "톱티어 비자", "정책연구결과", "국정과제"]
+  - id: oshri
+    name: "산업안전보건연구원"
+    url: "https://oshri.kosha.or.kr/oshri/index.do"
+    kind: optional
+    max_items: 20
+  - id: nia
+    name: "한국지능정보사회진흥원"
+    url: "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99835"
+    kind: optional
+    max_items: 20
+  - id: kalis
+    name: "국토안전관리원"
+    url: "https://www.kalis.or.kr/www/brd/m_92/list.do"
+    kind: optional
+    max_items: 20
